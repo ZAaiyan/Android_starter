@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ZAai</string>
+    <string name="hello_android">Hello Android</string>
+    <string name="intro_text">这是一个最基础的 Android 入门工程。你可以从 MainActivity、布局文件和 Manifest 开始学习。</string>
+</resources>
